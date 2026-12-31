@@ -4,6 +4,8 @@ A hand snaps its fingers, shatters into 140,000 specks, and a tracker follows ev
 
 ![A hand made of scan lines snaps its fingers and shatters](docs/preview.gif)
 
+**[See it on my site](https://ericsamuel.dev/snap)**
+
 ## Run it
 
 You need Python 3.10 or newer and [ffmpeg](https://ffmpeg.org).
